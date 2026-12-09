@@ -1,0 +1,11 @@
+{
+  "name": "korean-receipt-total-parser",
+  "version": "0.1.0",
+  "description": "Conservative, dependency-free total extraction from Korean receipt text.",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "exports": "./index.mjs",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
